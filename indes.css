@@ -13,7 +13,7 @@ h1{
 .button{
     margin-top: 20px;
     margin-bottom: 20px;
-
+    border-color: #ffff;
 }
 .casa{
     height: 100%;
@@ -22,4 +22,8 @@ h1{
 .escola{
     height: 100%;
     width: 200px;
+}
+img{
+    border-radius: 25px;
+    background-color: #ffff;
 }
